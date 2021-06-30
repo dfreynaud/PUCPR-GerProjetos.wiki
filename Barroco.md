@@ -1,10 +1,11 @@
 ### **Diego Velazquez**
 Barroco
 
-
+![](https://user-images.githubusercontent.com/48739649/124007518-d15e7780-d9b1-11eb-9c78-fe255bccd3f8.png)
 
 Nascimento: 6 de junho de 1599, Sevilha, Espanha
 
 Falecimento: 6 de agosto de 1660 (61 anos), Madrid, Espanha
 
 Obra: O Nascimento de Vênus
+
