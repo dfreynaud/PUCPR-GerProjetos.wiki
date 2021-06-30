@@ -9,7 +9,7 @@ Falecimento: 6 de agosto de 1660 (61 anos), Madrid, Espanha
 
 Obra: Infanta Margarida da Áustria, 1665 Juan Bautista Martínez del Mazo
 
-
+![](https://user-images.githubusercontent.com/48739649/124007967-4c279280-d9b2-11eb-9c46-5d6c99765031.png)
 
 Local: Museu do Prado
 
