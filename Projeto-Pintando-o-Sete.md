@@ -3,7 +3,7 @@
 Escolas de Artes:
 
 * [Renascimento](https://github.com/dfreynaud/PUCPR-GerProjetos/wiki/Renascimento)
-* Barroco
+* [Barroco](https://github.com/dfreynaud/PUCPR-GerProjetos/wiki/Barroco)
 * Simbolismo
 * Impressionismo
 * Cubismo
