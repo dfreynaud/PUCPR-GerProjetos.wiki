@@ -1,6 +1,7 @@
 ### **Oscar-Claude Monet**
 Impressionismo
 
+![](https://user-images.githubusercontent.com/48739649/124010363-1c2dbe80-d9b5-11eb-9751-fc0dc88671c1.png)
 
 Nascimento: 14 de novembro de 1840, Paris, Île-de-France, Reino da França
 
