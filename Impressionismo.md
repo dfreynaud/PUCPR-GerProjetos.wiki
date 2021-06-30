@@ -9,4 +9,6 @@ Falecimento: 5 de dezembro de 1926 (86 anos), Giverny, Normandia, República Fra
 
 Obra: Impressão Nascer do Sol
 
+![](https://user-images.githubusercontent.com/48739649/124010479-3cf61400-d9b5-11eb-97e6-9b5da370804a.png)
+
 Local: Museu Marmottan Monet
