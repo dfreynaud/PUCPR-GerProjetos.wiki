@@ -1,6 +1,7 @@
 ### **Albert Léon Gleizes**
 Cubismo
 
+![](https://user-images.githubusercontent.com/48739649/124012413-85163600-d9b7-11eb-948c-498037b2009e.png)
 
 Nascimento: 8 de Dezembro 1881, Paris, França
 
