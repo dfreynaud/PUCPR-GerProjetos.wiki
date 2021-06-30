@@ -6,7 +6,7 @@ Escolas de Artes:
 * [Barroco](https://github.com/dfreynaud/PUCPR-GerProjetos/wiki/Barroco)
 * [Simbolismo](https://github.com/dfreynaud/PUCPR-GerProjetos/wiki/Simbolismo)
 * [Impressionismo](https://github.com/dfreynaud/PUCPR-GerProjetos/wiki/Impressionismo)
-* Cubismo
+* [Cubismo](https://github.com/dfreynaud/PUCPR-GerProjetos/wiki/Cubismo)
 
 
 
